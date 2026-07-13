@@ -69,4 +69,4 @@ pytest
 
 ## 📬 Contact & Portfolio
 *   **LinkedIn:** [Your LinkedIn Profile URL]
-*   **Email:** [Your Professional Email Address]
+*   **Email:** joseppmm0@gmail.com
